@@ -6,6 +6,7 @@ export default function Basics() {
     <div>
       <Header/>
       <Content data="Basic"/>
+      <h3>Hellllllo</h3>
       <Footer/>
     </div>
   );
