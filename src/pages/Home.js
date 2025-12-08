@@ -18,7 +18,7 @@ export default function Home() {
           className="hero-img"
         />
       </main>
-      <footer/>
+      <Footer/>
     </>
   );
 }
