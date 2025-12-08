@@ -5,7 +5,7 @@ export default function Basics() {
   return (
     <div>
       <Header/>
-      <Content data="Basic" developer="malak"/>
+      <Content data="Basic"/>
       <Footer/>
     </div>
   );

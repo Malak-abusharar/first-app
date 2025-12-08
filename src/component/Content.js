@@ -1,9 +1,8 @@
-export default function Content({data, developer}) {
+import "./Content.css";
+export default function Content({data}) {
   return (
     <main className="page-content">
       {data} Page
-      <br/>
-      Developer: {developer}
     </main>
   )
 }
