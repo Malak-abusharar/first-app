@@ -6,6 +6,8 @@ import Basics from "./pages/Basics"
 import Frame from "./pages/Frameworks"
 import Tips from "./pages/Tips"
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { HelmetProvider } from 'react-helmet-async';
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -29,7 +31,9 @@ const router = createBrowserRouter([
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
+    <HelmetProvider>
 <RouterProvider router={router} />
+</HelmetProvider>
   </React.StrictMode>
 );
 
